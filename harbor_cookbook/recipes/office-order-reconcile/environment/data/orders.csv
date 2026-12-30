@@ -1,0 +1,14 @@
+order_id,customer_email,total_usd,status,paid_at
+EB-261229-0001,a@example.com,42.10,paid,2026-12-29T10:00:00Z
+EB-261229-0002,B@example.com,18.00,paid,2026-12-29T10:00:00Z
+EB-261229-0004,d@example.com,120.50,paid,2026-12-29T10:00:00Z
+EB-261229-0005,e@example.com,7.25,paid,2026-12-29T10:00:00Z
+EB-261229-0006,f@example.com,63.99,paid,2026-12-29T10:00:00Z
+EB-261229-0003,c@example.com,25.00,quoted,
+EB-261229-0007,g@example.com,88.80,paid,2026-12-29T10:00:00Z
+EB-261229-0008,h@example.com,31.40,refunded,
+EB-261229-0009,i@example.com,15.00,paid,2026-12-29T10:00:00Z
+EB-261229-0010,j@example.com,50.00,paid,2026-12-29T10:00:00Z
+EB-261229-0011,k@example.com,22.00,quoted,
+EB-261229-0012,l@example.com,9.90,paid,2026-12-29T10:00:00Z
+EB-261229-0013,m@example.com,77.00,pending_payment,

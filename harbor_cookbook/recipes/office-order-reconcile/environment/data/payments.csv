@@ -1,0 +1,13 @@
+txn_id,email,amount_usd,fee_usd,timestamp
+TX001,a@example.com,42.10,0.55,2026-12-29T10:01:00Z
+TX002,b@example.com,18.00,0.62,2026-12-29T10:02:00Z
+TX004,d@example.com,120.50,0.48,2026-12-29T10:04:00Z
+TX005,e@example.com,7.25,0.71,2026-12-29T10:05:00Z
+TX006,f@example.com,63.99,0.44,2026-12-29T10:06:00Z
+TX003,c@example.com,25.00,0.59,2026-12-29T10:03:00Z
+TX007,g@example.com,88.80,0.36,2026-12-29T10:07:00Z
+TX008,h@example.com,31.40,0.52,2026-12-29T10:08:00Z
+TX009b,i@example.com,15.00,9.99,2026-12-29T10:09:30Z
+TX009,i@example.com,15.00,0.60,2026-12-29T10:09:00Z
+TXX1,a@example.com,42.11,0.30,2026-12-29T10:01:30Z
+TXX2,zzz@example.com,10.00,0.20,2026-12-29T10:11:00Z

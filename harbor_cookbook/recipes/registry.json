@@ -55,6 +55,11 @@
       "name": "office-order-reconcile",
       "description": "Three-way CSV reconciliation (orders/payments/refunds) with nine checkpoints, partial credit, and five distractors.",
       "path": "recipes/office-order-reconcile"
+    },
+    {
+      "name": "office-order-reconcile",
+      "description": "Three-way CSV reconciliation (orders/payments/refunds) with nine checkpoints, partial credit, and five distractors.",
+      "path": "recipes/office-order-reconcile"
     }
   ]
 }

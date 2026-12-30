@@ -33,6 +33,7 @@ harbor run -p harbor_cookbook/recipes/<name> -a claude-code -m anthropic/claude-
 | [dns&#8209;blacklisting](harbor_cookbook/recipes/dns-blacklisting/) | Network-level hostname blacklisting with exact, wildcard, and regex rules. |
 | [skills](harbor_cookbook/recipes/skills/) | Giving agents access to custom skills. |
 | [multi&#8209;step](harbor_cookbook/recipes/multi-step/) | Ordered multi-step task with per-step instructions, tests, workdir uploads, healthcheck, early stopping, and per-step artifacts. |
+| [office&#8209;order&#8209;reconcile](harbor_cookbook/recipes/office-order-reconcile/) | Three-way CSV reconciliation with nine checkpoints, partial credit, and five distractors. |
 
 ## Optimization Examples
 

@@ -50,6 +50,11 @@
       "name": "multi-step",
       "description": "Ordered multi-step task with per-step instructions, tests, workdir uploads, verifier env, healthcheck, min_reward early stopping, and artifact collection.",
       "path": "recipes/multi-step"
+    },
+    {
+      "name": "office-order-reconcile",
+      "description": "Three-way CSV reconciliation (orders/payments/refunds) with nine checkpoints, partial credit, and five distractors.",
+      "path": "recipes/office-order-reconcile"
     }
   ]
 }
